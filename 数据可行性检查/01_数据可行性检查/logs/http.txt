@@ -1,0 +1,2 @@
+2026-12-16 16:20:32.366379 https://s.askci.com/data/price/170020/2025-08-01/2 HTTPSConnectionPool(host='s.askci.com', port=443): Read timed out. (read timeout=6)
+2026-12-16 16:21:05.616049 https://s.askci.com/data/price/130010/2023-01-03 HTTPSConnectionPool(host='s.askci.com', port=443): Read timed out. (read timeout=6)
